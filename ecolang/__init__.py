@@ -1,1 +1,1 @@
-"""EcoLang model recommendation prototype."""
+"""EcoLang package."""
