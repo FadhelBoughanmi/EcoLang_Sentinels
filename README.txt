@@ -1,4 +1,4 @@
-ECOLANG DARK UI V4
+ECOLANG 
 
 Installation :
 1. Sauvegardez votre version actuelle.
@@ -7,7 +7,6 @@ Installation :
 4. Installez les dépendances : pip install -r requirements.txt
 5. Lancez : streamlit run app.py
 
-Améliorations V4 :
 - Pareto : graphique interactif, survol des modèles, distinction visuelle des statuts et tableau des modèles dominés.
 - Historique : dates de première/dernière observation, moyenne mobile sur 7 observations, interprétation et tableau historique.
 - Exports : aperçu du rapport, TXT, CSV et PDF professionnel.
