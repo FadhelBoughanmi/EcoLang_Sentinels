@@ -1,4 +1,4 @@
-# EcoLang Dark UI V4
+# EcoLang 
 
 ## Installation
 
@@ -16,13 +16,6 @@
    ```bash
    streamlit run app.py
    ```
-
-## Améliorations de la version 4
-
-- **Analyse de Pareto :** graphique interactif, survol des modèles, distinction visuelle des statuts et tableau des modèles dominés.
-- **Historique :** dates de première et de dernière observation, moyenne mobile sur 7 observations, interprétation et tableau historique.
-- **Exports :** aperçu du rapport et export aux formats TXT, CSV et PDF professionnel.
-- **Simulateur et recommandation :** la logique et les calculs existants sont conservés.
 
 ## Remarques importantes
 
